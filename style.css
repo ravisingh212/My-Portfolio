@@ -1,0 +1,237 @@
+body {
+      background-color: #222222;
+      color: white;
+      margin: 0;
+      padding: 0;
+      font-family: "Poppins", sans-serif;
+}
+                                    /* Nav-Bar */
+.nav-bar {
+      height: 60px;
+      width: 100%;
+      background-color: #FA8112;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      position: sticky;
+      top: 0;
+}
+
+.menu {
+      width: 30%;
+      display: flex;
+      justify-content: flex-end;
+      justify-content: space-evenly;
+      cursor: pointer;
+}
+                                                      /* .main-container */
+.main-container {
+      height: 27rem;
+      width: 90%;
+      margin: 2% 5% 0 5%;
+      box-shadow: 0 4px 8px 0 #F5E7C6;
+      /* border: 8px solid #F5E7C6; */
+      border-radius: 1rem;
+      display: flex;
+}
+
+.main-container > .aboutme {
+      width: 65%;
+}
+
+.main-container > .aboutme >h3 {
+      margin-top: 1rem;
+      margin-left: 6rem;
+      margin-bottom: 0.8rem;
+}
+
+.main-container > .aboutme > h1 {
+      margin: 0 0 0 3rem;
+}
+
+.main-container > .aboutme > p {
+      margin-left: 2.9rem ;
+}
+
+.main-container > .image {
+      width: 35%;
+      display: flex;
+      justify-content: center;
+}
+
+.image img {
+      height: 15rem;
+      width: 15rem;
+      border: 5px solid #F5E7C6;
+      border-radius: 50%;
+      margin-top: 5rem;
+}
+                                                      /* Skill-container */
+
+.skill-container {
+      height: 33rem;
+      width: 95%;
+      margin: 1rem 2.5% 0 2.5%;
+}                                                      
+
+#h11 {
+       width: 40%;
+      background-color: #FA8112;
+      color: #F5E7C6;
+      margin: auto;
+      margin-top: 2rem;
+      margin-bottom: 1rem;
+      border-radius: 1rem;
+      display: flex;
+      justify-content: center;
+     
+}
+
+.skill-container > .skill-box {
+      display: flex;
+      justify-content: space-between;
+}
+
+.skill-box h2 {
+      text-align: center;
+}
+
+.skill-box p {
+      font-size: small;
+}
+
+.skill-box div {
+      width: 28%;
+      border-radius: 1.5rem;
+      padding-left: 10px;
+      padding-right: 5px;
+      box-shadow: 4px 4px 18px 0 #F5E7C6;
+}
+                                                             /* Project-Box */
+
+.project-container {
+      margin-top: 1rem;
+      height: 26rem;
+      width: 80%;
+      margin: auto;
+}
+
+.project-container > .pj-box {
+      display: flex;
+      justify-content: space-between;
+      
+}
+
+.pj-box div {
+      height: 25rem;
+      width: 25%;
+      box-shadow: 4px 4px 18px 0 #F5E7C6;
+      border-radius: 1.5rem;
+}
+
+.hide-div {
+      height: 25rem;
+      width: 30%;
+      box-shadow: 4px 4px 18px 0 #F5E7C6;
+      border-radius: 1.5rem;
+      text-align: center;
+      margin: auto;
+      align-content: center;
+}
+
+.hide-div > h2 {
+      cursor: pointer;
+      background-color: #F5E7C6;
+      margin: auto;
+      color: #222222;
+      width: 80%;
+      border-radius: 1rem;
+      opacity: 0.8;
+}
+
+.hide-div > h2:hover {
+      opacity: 1;
+      background-color: #222222;
+      color: #F5E7C6;
+}
+
+.pj-box h2 {
+      text-align: center;
+}
+
+.pj-box p {
+      font-size: small;
+      margin: 5px;
+}
+
+.pj-box button {
+    background-color: #FA8112;
+    text-decoration: none;
+    color: #F5E7C6;
+    font-weight: 700;
+    height: 2.5rem;
+    width: 8rem;
+    font-size: large;
+    border-radius: 8px;
+}
+
+.pj-box #btn1 {
+     margin: 8rem 6rem 2rem 5.7rem ;
+}
+
+.pj-box #btn2 {
+     margin: 6.9rem 6rem 2rem 5.7rem ;
+}
+
+.pj-box #btn3 {
+     margin: 3rem 6rem 2rem 5.7rem ;
+}
+
+.pj-box button a {
+      color: #F5E7C6;
+      font-weight: 700;
+      text-decoration:none ;
+}
+
+.pj-box button a:hover{
+      color: #222222;
+}
+
+.pj-box button:hover {
+      background-color: #F5E7C6; 
+      transform: scale(1.1);
+}
+
+                                                                /* ContactUs  */
+
+.contact-box {
+      text-align: center;
+      margin-top: 10rem;
+      border-radius: 5px;
+      background-color: #37353E;
+}
+
+.contact-box h3 {
+      color: #EF7722;
+      padding-top: 1rem;
+      padding-bottom: 0;
+}
+
+.contact-box p {
+      color: #FAA533;
+}
+
+.contact-box .social  i {
+      margin: 10px;
+      color: white;
+      opacity: 0.5;
+      font-size: 25px;
+}
+
+.contact-box .social i:hover {
+      opacity: 1;
+      transform: scale(1.1);
+}
+                                                           
+                                      
+                                                           /* animation */
