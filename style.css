@@ -32,7 +32,6 @@ body {
       width: 90%;
       margin: 2% 5% 0 5%;
       box-shadow: 0 4px 8px 0 #F5E7C6;
-      /* border: 8px solid #F5E7C6; */
       border-radius: 1rem;
       display: flex;
 }
@@ -132,15 +131,15 @@ body {
 }
 
 .pj1 {
-      transform: translateX(-100px);
+      transform: translateX(-150px);
 }
 
 .pj2 {
-      transform: translateY(-100px);
+      transform: translateY(-150px);
 }
 
 .pj3 {
-      transform: translateX(100px);
+      transform: translateX(150px);
 }
 
 .project-card.active {
@@ -217,6 +216,4 @@ body {
       opacity: 1;
       transform: scale(1.1);
 }
-                                                           
-                                      
-                                                           /* animation */
+                                                      
