@@ -33,8 +33,21 @@ contactBtn.addEventListener("click", () =>{
     });
 });
 
-hideBtn.addEventListener("click", () => {
-    
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      // Jab scroll karke div par aayein
+      entry.target.classList.add('active');
+    } else {
+      // Jab scroll karke div se door jayein (Upar ya Neeche)
+      entry.target.classList.remove('active');
+    }
+  });
+}, {
+  threshold: 0.1 // Jab div 10% dikhe tab animation start ho
 });
 
+const cards = document.querySelectorAll('.project-card');
+cards.forEach((card) => observer.observe(card));
 

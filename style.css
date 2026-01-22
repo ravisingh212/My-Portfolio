@@ -7,14 +7,16 @@ body {
 }
                                     /* Nav-Bar */
 .nav-bar {
+      position: sticky;
+      top: 0;      
+      z-index: 999;
       height: 60px;
       width: 100%;
       background-color: #FA8112;
       display: flex;
       justify-content: flex-end;
       align-items: center;
-      position: sticky;
-      top: 0;
+
 }
 
 .menu {
@@ -109,59 +111,51 @@ body {
 }
                                                              /* Project-Box */
 
-.project-container {
-      margin-top: 1rem;
-      height: 26rem;
-      width: 80%;
-      margin: auto;
-}
-
-.project-container > .pj-box {
+.pj-box {
+      margin-top: 2rem;
+      height: 28rem;
       display: flex;
-      justify-content: space-between;
+      justify-content: space-around;
+      overflow: hidden;
       
 }
 
-.pj-box div {
+.project-card {
+      margin-top: 1rem;
       height: 25rem;
       width: 25%;
       box-shadow: 4px 4px 18px 0 #F5E7C6;
       border-radius: 1.5rem;
+      position: relative;
+      opacity: 0;
+      transition: all 1s ease-out;
 }
 
-.hide-div {
-      height: 25rem;
-      width: 30%;
-      box-shadow: 4px 4px 18px 0 #F5E7C6;
-      border-radius: 1.5rem;
-      text-align: center;
-      margin: auto;
-      align-content: center;
+.pj1 {
+      transform: translateX(-100px);
 }
 
-.hide-div > h2 {
-      cursor: pointer;
-      background-color: #F5E7C6;
-      margin: auto;
-      color: #222222;
-      width: 80%;
-      border-radius: 1rem;
-      opacity: 0.8;
+.pj2 {
+      transform: translateY(-100px);
 }
 
-.hide-div > h2:hover {
+.pj3 {
+      transform: translateX(100px);
+}
+
+.project-card.active {
       opacity: 1;
-      background-color: #222222;
-      color: #F5E7C6;
+      transform: translate(0,0);
 }
+
 
 .pj-box h2 {
       text-align: center;
 }
 
 .pj-box p {
-      font-size: small;
-      margin: 5px;
+      margin-top: 5px;
+      margin-left: 8px;
 }
 
 .pj-box button {
@@ -170,21 +164,12 @@ body {
     color: #F5E7C6;
     font-weight: 700;
     height: 2.5rem;
-    width: 8rem;
+    width: 9rem;
     font-size: large;
     border-radius: 8px;
-}
-
-.pj-box #btn1 {
-     margin: 8rem 6rem 2rem 5.7rem ;
-}
-
-.pj-box #btn2 {
-     margin: 6.9rem 6rem 2rem 5.7rem ;
-}
-
-.pj-box #btn3 {
-     margin: 3rem 6rem 2rem 5.7rem ;
+    position: absolute;
+    top: 75%;
+    left: 35%;
 }
 
 .pj-box button a {
